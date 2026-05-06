@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>张凌赫 个人简介</title>
+  <style>
+    /* 并集选择器：一次性给多个标签设置样式 */
+    * , body , .container {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #f5f7fa;
+      color: #333;
+      line-height: 1.7;
+      padding: 20px;
+      /* font 系列复合属性（必须按顺序） */
+      font: 500 16px/1.8 "Microsoft Yahei", sans-serif;
+    }
+
+    .container {
+      max-width: 850px;
+      margin: 0 auto;
+      background: white;
+      padding: 45px;
+      border-radius: 12px;
+      box-shadow: 0 2px 15px rgba(0,0,0,0.08);
+    }
+
+    .avatar {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .avatar img {
+      width: 240px;
+      height: 240px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #eaeaea;
+    }
+
+    .name {
+      text-align: center;
+      /* font 系列属性 */
+      font: bold 30px/1.2 "Microsoft Yahei", sans-serif;
+      margin-bottom: 8px;
+      color: #2c3e50;
+    }
+
+    .job {
+      text-align: center;
+      color: #3498db;
+      font: 500 18px/1.5 "Microsoft Yahei", sans-serif;
+      margin-bottom: 35px;
+    }
+
+    .section {
+      margin-bottom: 30px;
+      padding-bottom: 15px;
+      border-bottom: 1px solid #f0f2f5;
+    }
+
+    .section:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .section h2 {
+      font: 600 20px/1.5 "Microsoft Yahei", sans-serif;
+      margin-bottom: 15px;
+      color: #2c3e50;
+      border-left: 4px solid #3498db;
+      padding-left: 10px;
+    }
+
+    .info-item {
+      margin-bottom: 10px;
+      display: flex;
+      flex-wrap: wrap;
+    }
+
+    .info-item .label {
+      min-width: 120px;
+      color: #666;
+      font-weight: 500;
+    }
+
+    .info-item .content {
+      flex: 1;
+    }
+
+    .skill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .skill {
+      background: #eaf5ff;
+      color: #3498db;
+      padding: 7px 15px;
+      border-radius: 20px;
+      font-size: 15px;
+    }
+
+    .award-list {
+      list-style: none;
+    }
+
+    .award-list li {
+      position: relative;
+      padding-left: 20px;
+      margin-bottom: 8px;
+    }
+
+    .award-list li::before {
+      content: "●";
+      color: #3498db;
+      position: absolute;
+      left: 0;
+      top: 0;
+    }
+
+    .about-me {
+      text-indent: 2em;
+      line-height: 1.8;
+      color: #555;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="avatar">
+      <img src="张.JPG" alt="张凌赫-个人头像">
+    </div>
+
+    <div class="section">
+      <h2>基本信息</h2>
+      <div class="info-item">
+        <span class="label">姓名：</span>
+        <span class="content">张凌赫</span>
+      </div>  
+      <div class="info-item">
+        <span class="label">出生日期：</span>
+        <span class="content">1997年12月30日</span>
+      </div>
+      <div class="info-item">
+        <span class="label">身高：</span>
+        <span class="content">190cm</span>
+      </div>
+      <div class="info-item">
+        <span class="label">籍贯：</span>
+        <span class="content">江苏.无锡</span>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>教育经历</h2>
+      <div class="info-item">
+        <span class="label">南京师范大学</span>
+        <span class="content">电气工程及其自动化</span>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>个人作品</h2>
+      <div class="info-item">
+        <span class="label">《逐玉》</span>
+        <span class="content">饰演：谢征</span>
+      </div>
+      <div class="info-item">
+        <span class="label">《宁安如梦》</span>
+        <span class="content">饰演：谢危</span>
+      </div>
+      <div class="info-item">
+        <span class="label">《爱你》</span>
+        <span class="content">饰演：何苏叶</span>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>技能特长</h2>
+      <div class="skill-list">
+        <div class="skill">PS</div>
+        <div class="skill">C语言</div>
+        <div class="skill">Word</div>
+        <div class="skill">CAD</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>获奖经历</h2>
+      <ul class="award-list">
+        <li>2025微博之夜微博年度热度演员</li>
+        <li>2025微博视界大会年度号召力演员</li>
+        <li>2024爱奇艺尖叫之夜亚太年度观众喜爱演员</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>
